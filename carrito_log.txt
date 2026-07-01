@@ -1,0 +1,7 @@
+2024-07-23 20:17:44 - Cliente ID: 2 - Producto ID:  - Cantidad: 
+2024-07-23 20:17:49 - Cliente ID: 2 - Producto ID:  - Cantidad: 
+2024-07-23 20:19:19 - Cliente ID: 2 - Producto ID:  - Cantidad: 
+2024-07-23 20:26:37 - Cliente ID: 2 - Producto ID:  - Cantidad: 
+2024-07-23 20:26:42 - Cliente ID: 2 - Producto ID:  - Cantidad: 
+2024-07-23 20:26:51 - Cliente ID: 2 - Producto ID:  - Cantidad: 
+2024-07-23 20:31:48 - Cliente ID: 2 - Producto ID:  - Cantidad: 
